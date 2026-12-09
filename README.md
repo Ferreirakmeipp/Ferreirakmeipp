@@ -1,20 +1,17 @@
-&lt;h1 align="center"&gt;👋 Olá, eu sou Anderson Ferreira&lt;/h1&gt;
+<h1 align="center">👋 Olá, eu sou Anderson Ferreira</h1>
 
-&lt;p align="center"&gt;
-  &lt;b&gt;Software Developer&lt;/b&gt; | &lt;b&gt;AI-Assisted Development&lt;/b&gt; | &lt;b&gt;SaaS&lt;/b&gt; | &lt;b&gt;AI Automation&lt;/b&gt; | &lt;b&gt;Software Engineering Student&lt;/b&gt;
-&lt;/p&gt;
+<p align="center">
+  <b>Software Developer</b> | <b>AI-Assisted Development</b> | <b>SaaS</b> | <b>AI Automation</b> | <b>Software Engineering Student</b>
+</p>
 
-&lt;p align="center"&gt;
-  &lt;a href="https://www.linkedin.com/in/anderson-ferreira-oficial/"&gt;
-    &lt;img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://www.instagram.com/ferreira_cdm/"&gt;
-    &lt;img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"&gt;
-  &lt;/a&gt;
-  &lt;a href="https://www.youtube.com/@AndersonFerreira.777"&gt;
-    &lt;img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+<p align="center">
+  <a href="https://ferreira.operacaoinvictus.cloud/">
+    <img src="https://img.shields.io/badge/Site-ferreira.operacaoinvictus.cloud-3D6BFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Site">
+  </a>
+  <a href="https://www.instagram.com/ferreira.invictus/">
+    <img src="https://img.shields.io/badge/Instagram-@ferreira.invictus-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+</p>
 
 ---
 
@@ -81,8 +78,8 @@ Atualmente cursando **Bacharelado em Engenharia de Software** na Uninter.
 
 ## 📦 Projetos em Destaque
 
-&gt; ⚠️ **Os códigos-fonte dos projetos comerciais em produção são privados por segurança.**  
-&gt; Abaixo estão as apresentações públicas dos sistemas que desenvolvo e mantenho.
+> ⚠️ **Os códigos-fonte dos projetos comerciais em produção são privados por segurança.**  
+> Abaixo estão as apresentações públicas dos sistemas que desenvolvo e mantenho.
 
 ### 🥋 JiuFlow Studio
 **SaaS multi-tenant para gestão de academias de Jiu-Jitsu**
@@ -140,25 +137,19 @@ Atualmente cursando **Bacharelado em Engenharia de Software** na Uninter.
 
 ## 📊 GitHub Activity
 
-&lt;p align="center"&gt;
-  &lt;img src="https://github-readme-stats.vercel.app/api?username=Ferreirakmeipp&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats"&gt;
-&lt;/p&gt;
-
-&lt;p align="center"&gt;
-  &lt;img src="https://github-readme-streak-stats.herokuapp.com/?user=Ferreirakmeipp&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"&gt;
-&lt;/p&gt;
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ferreirakmeipp&theme=github-dark-blue&hide_border=true" alt="GitHub Streak">
+</p>
 
 ---
 
 ## 📫 Contato
 
-- 💼 **LinkedIn:** [anderson-ferreira-oficial](https://www.linkedin.com/in/anderson-ferreira-oficial/)
-- 📸 **Instagram:** [@ferreira_cdm](https://www.instagram.com/ferreira.invictus/)
-- 🎬 **YouTube:** [@AndersonFerreira.777](https://www.youtube.com/@AndersonFerreira.777)
-- 🏢 **Empresa:** [Invictus Link](https://www.linkedin.com/company/invictus-link)
+- 🌐 **Site:** [ferreira.operacaoinvictus.cloud](https://ferreira.operacaoinvictus.cloud/)
+- 📸 **Instagram:** [@ferreira.invictus](https://www.instagram.com/ferreira.invictus/)
 
 ---
 
-&lt;p align="center"&gt;
-  &lt;i&gt;"Construo produtos que resolvem problemas reais — com código, IA e estratégia."&lt;/i&gt;
-&lt;/p&gt;
+<p align="center">
+  <i>"Construo produtos que resolvem problemas reais — com código, IA e estratégia."</i>
+</p>
